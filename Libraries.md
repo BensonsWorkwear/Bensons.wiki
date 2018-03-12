@@ -1,1 +1,1 @@
-This project uses Butterknife
+This project currently uses the [Butterknife](https://jakewharton.github.io/butterknife/) library. Here is the Javadoc for said library: [https://jakewharton.github.io/butterknife/javadoc/](https://jakewharton.github.io/butterknife/javadoc/).
