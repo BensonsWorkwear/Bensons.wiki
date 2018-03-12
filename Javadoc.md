@@ -1,1 +1,1 @@
-Javadoc location
+The Javadoc is a documentation of all the function inside the project, it should help any one new to orientate themselves. The Javadoc is published in the gh-pages branch. To access it go to [https://bensonsworkwear.github.io/Bensons/index.html](https://bensonsworkwear.github.io/Bensons/index.html).
