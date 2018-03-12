@@ -4,4 +4,4 @@ The Javadoc is published in the "gh-pages" branch. To access it go to [https://b
 
 Please don't push a new version of the Javadoc inside the "main" branch, not even inside the docs folder. Don't mix the app with the documentation.
 
-DO NOT MERGE THE "gh-pages" BRANCH WITH THE "main" BRANCH.
+DO NOT MERGE THE "gh-pages" BRANCH WITH "main".
