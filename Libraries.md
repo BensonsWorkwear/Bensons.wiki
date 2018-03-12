@@ -1,1 +1,1 @@
-This proyect uses Butterknife
+This project uses Butterknife
