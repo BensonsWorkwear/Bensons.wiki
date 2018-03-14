@@ -15,6 +15,19 @@ Please when writing code use the basic code conventions, these include:
 * Use comments (block, single line, trailing and end-of-line comments)
 * Use documentation comments (These are different to normal comments)
 * Use indentation.
+* Don't do this, it's writting more than what is necesary:
+
+`if (booleanExpression) {`
+
+     return TRUE;
+`} else {`
+
+     return FALSE;
+`}`
+
+This should instead be written as:
+
+`return booleanExpression;`
 
 Please check this pdf about code conventions before starting to write anything: [http://www.oracle.com/technetwork/java/codeconventions-150003.pdf](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf)
 
