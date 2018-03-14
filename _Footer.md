@@ -1,1 +1,1 @@
-I'm adding memes at the end and some others "hidden" in the text so you have to read everything.
+I'm adding memes at the end of the pages and some others "hidden" in the text so you have to read everything.
