@@ -1,7 +1,7 @@
 ### Introduction
 Following the code conventions has more importance than what people give it. A well written code might do the same as any other code in performance and capabilities but it's easier to the eyes. It's faster to understand and also to locate things in a properly written code.
 
-Remember that you are not the only one that has to understand it, people will have to make modifications or continue where you left, so using some simple code conventions will make their life easier.
+Remember that you are not the only one that has to understand it, people will have to make modifications or continue where you left, so following some simple code conventions will make their life easier.
 
 Luckily in Android Studio is very easy to do this since it has a format tool. Simply by pressing Ctrl + Alt + L (or going to Code > Reformat Code) Android Studio will indent the code automaticly. However, it won't do all the work for you, it still won't fix you [spaghetty code](https://www.youtube.com/watch?v=shoTTC3PeKg), that is something that you'll have to fix for yourself.
 
