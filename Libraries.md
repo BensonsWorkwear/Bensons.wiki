@@ -1,4 +1,4 @@
-This project uses multiple external libraries to work. The libraries add functionality without the need to write code yourself, this way the code is tidier, faster to add functionalities and it's less likely that it will have errors.
+This project uses multiple external libraries to work. The libraries add functionality without the need to write code yourself, this way the code is tidier, faster to add functionalities and it's less likely that it will have [errors](https://i.redd.it/xd6wmk6mz6201.png).
 
 These are the external libraries currently being used:
 
