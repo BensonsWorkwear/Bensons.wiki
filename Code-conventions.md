@@ -16,15 +16,13 @@ Please when writing code use the basic code conventions, these include:
 * Use documentation comments (These are different to normal comments)
 * Use indentation.
 * Don't do this, it's writting more than what is necesary:
-
-`if (booleanExpression) {`
-
+```
+if (booleanExpression) {
      return TRUE;
-`} else {`
-
+} else {
      return FALSE;
-`}`
-
+}
+```
 This should instead be written as:
 
 `return booleanExpression;`
