@@ -19,3 +19,5 @@ When developing the app these are some of the resources that I used. I'm going t
 2. [StackOverflow](https://stackoverflow.com/) is what you will be using most of you time. Most of the questions you'll have have already been asked and answered. If not, you can ask you own.
 
 3. [Google](https://www.google.com), [Duckduckgo](https://www.duckduckgo.com) or (god forbid) [Bing](https://i.pinimg.com/736x/b5/58/7e/b5587ef0fe83e8b42c27db8333b3cfc5.jpg). Pretty straight forward, I don't think it needs much explanation.
+
+![Clasic](https://i.redd.it/2x4o3nw0b1d01.jpg)
