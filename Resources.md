@@ -18,7 +18,7 @@ When developing the app these are some of the resources that I used. I'm going t
 
 2. [StackOverflow](https://stackoverflow.com/) is what you will be using most of you time. Most of the questions you'll have have already been asked and answered. If not, you can ask you own.
 
-3. [Google](https://www.google.com), [Duckduckgo](https://www.duckduckgo.com) or (god forbid) [Bing](https://i.pinimg.com/736x/b5/58/7e/b5587ef0fe83e8b42c27db8333b3cfc5.jpg). Pretty straight forward, I don't think it needs much explanation.
+3. [Google](https://www.google.com), [Duckduckgo](https://www.duckduckgo.com) or (god forbid) [Bing](https://i.pinimg.com/736x/b5/58/7e/b5587ef0fe83e8b42c27db8333b3cfc5.jpg) are pretty straight forward, I don't think they needs much explanation why whould you use them.
 
 4. [Android arsenal](https://android-arsenal.com) is a great website to find libraries for the app. Other ways to find libraries would be by searching for what you want on the internet. Using this website is more efficent since they are all listed and can even be sorted by rating, free/paid, ... which makes it very easy to find what you want.
 
