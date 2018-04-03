@@ -15,7 +15,7 @@ Please when writing code use the basic code conventions, these include:
 * Use comments (block, single line, trailing and end-of-line comments)
 * Use documentation comments (These are different to normal comments)
 * Use indentation.
-* Don't do this, it's writting more than what is necesary:
+* Don't do [this](https://i.imgur.com/zVisRxD.jpg), it's writting more than what is necesary:
 ```java
 if (booleanExpression) {
      return TRUE;
