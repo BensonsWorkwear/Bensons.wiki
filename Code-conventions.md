@@ -8,7 +8,7 @@ Luckily in Android Studio is very easy to do this since it has a format tool. Si
 ### Conventions
 Please when writing code use the basic code conventions, these include:
 * Declare the varibles at the top of blocks.
-* Leave spaces ej.: (use: `x = 5 + 1` instead of: `x=5+1`). This also includes between chunks of code suck as leaving one blank between one if and another.
+* Leave spaces ej[.:](https://i.redd.it/9incyzjadpo01.jpg) (use: `x =  instead of: `x=). This also includes between chunks of code suck as leaving one blank between one if and another.
 * Use functions when possible.
 * Don't write everything in the same file. Create more .java files as necesary.
 * If a line of code is too long wrap it.
