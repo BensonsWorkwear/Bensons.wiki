@@ -6,9 +6,9 @@ These are the external libraries currently being used:
  you to bind views and callbacks to fields and methods. This is their webpage: [https://jakewharton.github.io/butterknife/](https://jakewharton.github.io/butterknife/).
 Here is the Javadoc for said library: [https://jakewharton.github.io/butterknife/javadoc/](https://jakewharton.github.io/butterknife/javadoc/).
 
-* [**PhotoView**](https://github.com/chrisbanes/PhotoView) allows you to add the posibility of zooming in and out of an image and other functionalities. To update the library go to this page: [https://jitpack.io/#chrisbanes/PhotoView](https://jitpack.io/#chrisbanes/PhotoView). Once there select the version you desire and follow the instructions bellow. You will need the replace the old import code [to](https://i.redd.it/c313g9ul5kn01.png) avoid problems.
+* [**PhotoView**](https://github.com/chrisbanes/PhotoView) allows you to add the posibility of zooming in and out of an image and other functionalities. To update the library go to this page: [https://jitpack.io/#chrisbanes/PhotoView](https://jitpack.io/#chrisbanes/PhotoView). Once there select the version you desire and follow the instructions bellow. You will need the replace the old import code to avoid problems.
 
-* [**Android Material Color Picker Dialog**](https://github.com/Pes8/android-material-color-picker-dialog) is a easy to use colour picker. It has RGB and alpha sliders to select the desired colour. Read the README page in the github to see how to update.
+* [**Android Material Color Picker Dialog**](https://github.com/Pes8/android-material-color-picker-dialog) [is](https://i.redd.it/c313g9ul5kn01.png) a easy to use colour picker. It has RGB and alpha sliders to select the desired colour. Read the README page in the github to see how to update.
 
 * [**ShowcaseView**](https://github.com/amlcurran/ShowcaseView) is a tool to make tutorial by highliting different parts of the app. Check the GitHub readme for more information about how to use and update it.
 
