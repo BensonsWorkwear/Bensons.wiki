@@ -8,6 +8,8 @@ Luckily in Android Studio is very easy to do this since it has a format tool. Si
 ### Conventions
 Please when writing code use the basic code conventions, these include:
 * Declare the varibles at the top of blocks.
+* Fragment .java files' name should ending with the word "Fragment" (ej.: AboutFragment, SendFragment).
+* Fragment .xml files' name should begin with "fragment_" at the beginning (ej.: fragment_about, fragment_send).
 * Leave spaces ej[.:](https://i.redd.it/9incyzjadpo01.jpg) (use: `x =  instead of: `x=). This also includes between chunks of code suck as leaving one blank between one if and another.
 * Use functions when possible.
 * Don't write everything in the same file. Create more .java files as necesary.
