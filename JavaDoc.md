@@ -6,6 +6,6 @@ The Javadoc is published in the "gh-pages" branch to keep it separated from the 
 
 Please don't push a new version of the Javadoc inside the "main" branch, not even inside the docs folder. Don't mix the app with the documentation.
 
-DO NOT MERGE THE "gh-pages" BRANCH WITH "main".
+**DO NOT MERGE THE "gh-pages" BRANCH WITH "main".**
 
 ![I'm sorry](https://i.warosu.org/data/g/img/0622/15/1504367149081.jpg)
