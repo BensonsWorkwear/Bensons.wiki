@@ -1,4 +1,4 @@
-_Some of the libraries are iinstalled but not used because the code to implement them has not been written_
+_Some of the libraries are installed but not used because the code to implement them has not yet been written_
 
 When developing the app these are some of the resources that I used. I'm going to write them down because you might find it useful.
 
