@@ -1,3 +1,5 @@
+_Some of the libraries are iinstalled but not used because the code to implement them has not been written_
+
 When developing the app these are some of the resources that I used. I'm going to write them down because you might find it useful.
 
 1. [https://material.io/](https://material.io/) is a website developed by google that has a lot of information regarding app development. I case you are lazy here is what you will find.
